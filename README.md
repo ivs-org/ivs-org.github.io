@@ -44,3 +44,5 @@ automatic encrypted transcription. Keys are released only after approval.
 E2EE late admission and visible connection progress: source `88e39aa60` (2026-12-13).
 
 E2EE banner above participant overlays: source `184a95531`.
+
+MLS cold initialization deadline and E2EE status layout: source `40a937cb7`.
