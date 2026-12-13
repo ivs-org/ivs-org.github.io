@@ -46,3 +46,5 @@ E2EE late admission and visible connection progress: source `88e39aa60` (2026-12
 E2EE banner above participant overlays: source `184a95531`.
 
 MLS cold initialization deadline and E2EE status layout: source `40a937cb7`.
+
+Admitted E2EE speech translation publishing and dependent transcription consent: web source `98a811f6a`, matching backend `3df58a4fb`.
