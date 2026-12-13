@@ -36,3 +36,7 @@ remain available for already open tabs.
 E2EE service consent for Recorder and Transcriber. The matching backend and
 native services must support MLS/SFrame service admission version 1.
 Previous hashed assets remain available for already open clients.
+
+2026-12-13: publish source f1846eeba with a moderator consent prompt for
+automatic E2EE transcription. Matching server support is required to schedule
+automatic encrypted transcription. Keys are released only after approval.
