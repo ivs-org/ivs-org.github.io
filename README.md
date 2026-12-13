@@ -31,3 +31,8 @@ not enabled in this temporary pilot; ingress is restricted to the RTC source IPs
 client protocol 619. Demo and all three required RTC media nodes now run the
 same signed Linux release. Entry: index-wOBIphDC.js. Previous hashed assets
 remain available for already open tabs.
+
+2026-12-13: publish the web client from source 28377ec2d, including explicit
+E2EE service consent for Recorder and Transcriber. The matching backend and
+native services must support MLS/SFrame service admission version 1.
+Previous hashed assets remain available for already open clients.
