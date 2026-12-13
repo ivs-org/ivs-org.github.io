@@ -42,3 +42,5 @@ automatic E2EE transcription. Matching server support is required to schedule
 automatic encrypted transcription. Keys are released only after approval.
 
 E2EE late admission and visible connection progress: source `88e39aa60` (2026-12-13).
+
+E2EE banner above participant overlays: source `184a95531`.
